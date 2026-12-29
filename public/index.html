@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WebDars</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body><h1>WebDars</h1>
+<section id="auth"><p>Veb-dasturlashni kod yozib o'rganing.</p>
+<form id="form"><input id="email" type="email" placeholder="Email" aria-label="Email" maxlength="254" required autocomplete="username">
+<input id="password" type="password" placeholder="Parol (kamida 12 belgi)" aria-label="Parol" minlength="12" maxlength="72" required autocomplete="current-password">
+<input id="otp" inputmode="numeric" maxlength="6" placeholder="2FA kodi (yoqilgan bo'lsa)" aria-label="2FA kodi"><button value="login">Kirish</button> <button value="register">Ro'yxatdan o'tish</button></form><p id="authMsg" role="alert"></p><details><summary>Parolni tiklash</summary><input id="remail" type="email" placeholder="Email"><input id="rcode" placeholder="Tiklash kodi"><input id="rpass" type="password" placeholder="Yangi parol (kamida 12 belgi)"><button id="reset">Tiklash</button></details></section>
+<main id="app" hidden><progress id="bar" max="100" value="0"></progress> <b id="pct">0%</b> <button id="logout">Chiqish</button>
+<details><summary>Xavfsizlik</summary><input id="pw" type="password" placeholder="Joriy parol"><button id="rec">Tiklash kodi olish</button><button id="setup">2FA sozlash</button><input id="totp" inputmode="numeric" maxlength="6" placeholder="6 xonali kod"><button id="enable">2FA yoqish</button><p id="sec" role="status"></p></details><select id="nav" aria-label="Dars"></select><h2 id="title"></h2><p id="text"></p>
+<textarea id="code" rows="8" spellcheck="false" aria-label="Kod"></textarea><button id="run">Kodni ishga tushirish</button>
+<iframe id="preview" title="Natija" sandbox="allow-scripts"></iframe>
+<h3 id="q"></h3><div id="options"></div><p id="msg" role="status"></p></main></body></html>
